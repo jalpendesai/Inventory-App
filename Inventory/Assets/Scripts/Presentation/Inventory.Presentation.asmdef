@@ -1,0 +1,16 @@
+{
+    "name": "Inventory.Presentation",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f4d757c7522243441b1e9bedf2bcd974"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

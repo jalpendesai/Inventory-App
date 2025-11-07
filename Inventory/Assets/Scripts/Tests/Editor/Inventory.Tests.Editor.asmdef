@@ -1,0 +1,19 @@
+{
+    "name": "Inventory.Tests.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f4d757c7522243441b1e9bedf2bcd974",
+        "GUID:0f2b2e67a51adb3439f18d08f9cc7d98"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
